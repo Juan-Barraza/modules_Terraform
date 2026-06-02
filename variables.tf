@@ -20,3 +20,17 @@ variable "route_table_cidr" {
 variable "region_provider" {
   type = string
 }
+
+variable "ec2_spects" {
+  description = "instances paramethers"
+  type = map(string)
+}
+
+variable "ingress_port_list" {
+  type = list(number)
+}
+
+variable "sg_ingress_cdir" {
+  description = "CDIR for ingress"
+  type = list(string)
+}
